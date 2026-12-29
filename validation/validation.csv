@@ -1,0 +1,9 @@
+check,expected,observed,result,evidence
+exhaustive_16,16/16 match,16/16 match,PASS,outputs/simulation_log.txt
+normal_assert,1,1,PASS,outputs/simulation_log.txt
+reset_dominant,0,0,PASS,outputs/simulation_log.txt
+enable_off,0,0,PASS,outputs/simulation_log.txt
+input_a_low,0,0,PASS,outputs/simulation_log.txt
+input_b_low,0,0,PASS,outputs/simulation_log.txt
+registered_latency,1,1,PASS,outputs/simulation_log.txt
+async_reset,0,0,PASS,outputs/simulation_log.txt

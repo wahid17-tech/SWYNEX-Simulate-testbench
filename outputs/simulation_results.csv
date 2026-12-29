@@ -1,0 +1,17 @@
+reset,enable,input_a,input_b,y,expected,result
+0,0,0,0,0,0,PASS
+0,0,0,1,0,0,PASS
+0,0,1,0,0,0,PASS
+0,0,1,1,0,0,PASS
+0,1,0,0,0,0,PASS
+0,1,0,1,0,0,PASS
+0,1,1,0,0,0,PASS
+0,1,1,1,1,1,PASS
+1,0,0,0,0,0,PASS
+1,0,0,1,0,0,PASS
+1,0,1,0,0,0,PASS
+1,0,1,1,0,0,PASS
+1,1,0,0,0,0,PASS
+1,1,0,1,0,0,PASS
+1,1,1,0,0,0,PASS
+1,1,1,1,0,0,PASS

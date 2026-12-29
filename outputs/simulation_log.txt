@@ -1,0 +1,34 @@
+Task 3 simulation — Python reference model (mirrors Verilog TB checks)
+y = (~reset) & enable & input_a & input_b
+
+=== Exhaustive: all 16 combinations ===
+reset enable input_a input_b | y expected result
+  0      0       0       0    | 0    0     PASS
+  0      0       0       1    | 0    0     PASS
+  0      0       1       0    | 0    0     PASS
+  0      0       1       1    | 0    0     PASS
+  0      1       0       0    | 0    0     PASS
+  0      1       0       1    | 0    0     PASS
+  0      1       1       0    | 0    0     PASS
+  0      1       1       1    | 1    1     PASS
+  1      0       0       0    | 0    0     PASS
+  1      0       0       1    | 0    0     PASS
+  1      0       1       0    | 0    0     PASS
+  1      0       1       1    | 0    0     PASS
+  1      1       0       0    | 0    0     PASS
+  1      1       0       1    | 0    0     PASS
+  1      1       1       0    | 0    0     PASS
+  1      1       1       1    | 0    0     PASS
+
+=== Directed cases ===
+PASS normal_assert y=1
+PASS reset_dominant y=0
+PASS enable_off y=0
+PASS input_a_low y=0
+PASS input_b_low y=0
+
+=== Registered wrapper ===
+PASS y_reg=1 after clock edge (1-cycle latency)
+PASS y_reg=0 immediately on async reset (no clock needed)
+
+PASS: all 23 checks match (16 exhaustive + 5 directed + 2 registered)
